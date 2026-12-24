@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [shatakshisingh24/Medvice](https://github.com/shatakshisingh24/Medvice). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 ![](assets/medvice.gif)
 # MEDVICE :heart_decoration:
 
